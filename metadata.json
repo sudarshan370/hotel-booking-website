@@ -1,0 +1,6 @@
+{
+  "name": "Hotel Room Booking System",
+  "description": "Full-stack Hotel Booking system powered by Supabase with Admin Management Dashboard",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
